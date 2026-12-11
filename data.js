@@ -43,7 +43,6 @@ const people = [
  {name:'Yuqi Hou',role:'PhD student',bio:'Eye gaze tracking and deep learning.',group:'PhD',photo:'assets/people/yuqi-hou.jpg',photoPosition:'natural',initials:'YH'},
  {name:'Zhuo Chen',role:'PhD student',bio:'Hand-object interaction and 3D contact modelling for grasp generation.',group:'PhD',url:'https://chzh9311.github.io/',photo:'assets/people/zhuo-chen.jpg',photoPosition:'natural',initials:'ZC'},
  {name:'Hyunjin Cho',role:'PhD student',bio:'Human and hand pose estimation; personalised hand modelling.',group:'PhD',url:'https://chojinie.github.io/',photo:'assets/people/hyunjin-cho.jpg',photoPosition:'natural',initials:'HC'},
- {name:'Shijing Wang',role:'Visiting PhD student · Beijing Jiaotong University, China',bio:'Gaze following and vision-language models.',group:'Visiting Students',photo:'assets/people/shijing-wang.jpg',photoPosition:'natural',initials:'SW'},
  {name:'JunYeong Park',role:'Visiting PhD student · Dankook University, South Korea',group:'Visiting Students',photo:'assets/people/junyeong-park.png',photoPosition:'natural',initials:'JP'},
  {name:'Changhwan Choi',role:'Visiting PhD student · Dankook University, South Korea',group:'Visiting Students',photo:'assets/people/changhwan-choi.png',photoPosition:'natural',initials:'CC'},
  {name:'Jiahui Yin',role:'PhD student · 2024–',group:'PhD',photo:'assets/people/jiahui-yin.jpg',photoPosition:'natural',initials:'JY'},
@@ -56,6 +55,7 @@ const people = [
  {name:'ByeongMin Tae',role:'Visiting researcher',bio:'Visiting from the Korean Government.',group:'Visiting Researchers',initials:'BT'},
  {name:'Homin Lee',role:'Visiting researcher',bio:'Visiting from Gyeonggi Provincial Government, South Korea.',group:'Visiting Researchers',initials:'HL'},
  {name:'Jiyoun Moon',role:'Visiting Professor · Sabbatical visit',bio:'Visiting from Chosun University, South Korea.',group:'Visiting Researchers',photo:'assets/people/jiyoun-moon-portrait.png',photoPosition:'natural',initials:'JM'},
+ {name:'Shijing Wang',previousRole:'Visiting PhD student · Beijing Jiaotong University, China',currentPosition:'Not specified',group:'Alumni'},
  {name:'Cai Wingfield',previousRole:'Research Fellow',currentPosition:'Senior Research Data Scientist, University of Birmingham',group:'Alumni'},
  {name:'Kangning Zhang',previousRole:'PhD student',currentPosition:'CDT student, University of Oxford (Big Data Institute)',group:'Alumni'},
  {name:'Hao Chen',previousRole:'Research Assistant and MSc student',currentPosition:'PhD student, University of Cambridge',group:'Alumni'},
@@ -574,7 +574,6 @@ const publications=[
  {year:2024,title:'Dual Prototype-Driven Objectness Decoupling for Cross-Domain Object Detection in Urban Scene',authors:'T. Kim, J. Na, J. Hwang, H. J. Chang, W. Hwang',venue:'ACCV 2024',link:'https://scholar.google.com/scholar?q=Dual+Prototype-Driven+Objectness+Decoupling+for+Cross-Domain+Object+Detection+in+Urban+Scene',tag:'Google Scholar'},
  {year:2024,title:'GRF-MV: Ground Reaction Force Estimation from Monocular Video',authors:'J. Katsu, E. Dasgupta, H. J. Chang',venue:'BMVC 2024 Workshop (ANIMA)',link:'https://scholar.google.com/scholar?q=GRF-MV%3A+Ground+Reaction+Force+Estimation+from+Monocular+Video',tag:'Google Scholar'},
  {year:2024,title:'The Second Visual Object Tracking Segmentation VOTS2024 Challenge Results',authors:'M. Kristan, J. Matas, P. Tokmakov, M. Felsberg, L. Čehovin Zajc, A. Lukežič, K.-T. Tran, X.-S. Vu, J. Björklund, H. J. Chang, et al.',venue:'ECCV 2024',link:'https://scholar.google.com/scholar?q=The+Second+Visual+Object+Tracking+Segmentation+VOTS2024+Challenge+Results',tag:'Google Scholar'},
- {year:2024,title:'Bidirectional Regression for Monocular 6DoF Head Pose Estimation and Reference System Alignment',authors:'S. Chun, B. Kim, H. J. Chang, J. Y. Chang',venue:'2024 preprint',link:'https://scholar.google.com/scholar?q=Bidirectional+Regression+for+Monocular+6DoF+Head+Pose+Estimation+and+Reference+System+Alignment',tag:'Google Scholar'},
 ];
 const newsItems=[
  {date:'SEP 2026',title:'Four papers accepted to NeurIPS 2026',source:'Visual Learning Group @UoB',url:'https://cvlab-uob.github.io/'},
