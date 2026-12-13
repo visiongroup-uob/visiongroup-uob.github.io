@@ -1446,7 +1446,7 @@ const publications=[
 const newsItems=[
  {date:'DEC 2026',title:'GaU-SLAM, on Gaussian-level uncertainty modelling for robust SLAM in dynamic scenes, accepted to 3DV 2027',source:'Hao Ai, Jianbo Jiao, Aleš Leonardis and Eyal Ofek',url:'https://eyalofek.org/'},
  {date:'DEC 2026',title:'EPSRC Core Equipment Award 2026 for XR research infrastructure, adding two high-power compute servers with A100 GPUs to Computer Science',source:'Eyal Ofek · Mixed Reality research',url:'https://eyalofek.org/'},
- {date:'DEC 2026',title:'Eyal Ofek joins the Horizon TRANCENDS project (PI: Prof. Carmel Menashe, Psychology), starting February 2027',source:'Eyal Ofek · Mixed Reality research',url:'https://eyalofek.org/'},
+ {date:'DEC 2026',title:'Eyal Ofek and Rickson Mesquita (Computer Science) join the Horizon TRANCENDS project (PI: Prof. Carmel Menashe, Psychology), starting February 2027',source:'Eyal Ofek · Mixed Reality research',url:'https://eyalofek.org/'},
  {date:'DEC 2026',title:'Abeer Alqahtani joins as a PhD student, co-supervised by Prof. Eyal Ofek and Dr. Massimiliano Di Luca',source:'Visual Learning Group @UoB',url:'https://eyalofek.org/students/'},
  {date:'OCT 2026',title:'MagicPen, a variable-length haptic stylus for 3D content creation in VR, presented at UIST 2026',source:'Eyal Ofek · Mixed Reality research',url:'https://eyalofek.org/research-blog-magicpen/'},
  {date:'SEP 2026',title:'Four papers accepted to NeurIPS 2026',source:'Visual Learning Group @UoB',url:'https://cvlab-uob.github.io/'},
