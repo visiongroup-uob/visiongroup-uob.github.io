@@ -58,5 +58,7 @@
 .topic-link{display:inline-block;margin-top:11px;border-bottom:1px solid #c59a00;color:#5e4900;font-size:11px;font-weight:800;line-height:1.5}
 .topic-link:hover{color:#1b1b1b;border-color:#1b1b1b}
 
-.hero-art img.is-paper{object-fit:contain;object-position:center;box-sizing:border-box;padding:56px 5% 96px 20%;background:#1b1b1b}.hero-art figcaption{z-index:2}.hero-art figcaption a{color:inherit;border-bottom:1px solid #fafafa66}.hero-art figcaption a:hover{border-bottom-color:#e1bd52;color:#e1bd52}
-@media(max-width:680px){.hero-art img.is-paper{padding:70px 6% 90px}}
+.hero-art figcaption{z-index:2}.hero-art figcaption a{color:inherit;border-bottom:1px solid #fafafa66}.hero-art figcaption a:hover{border-bottom-color:#e1bd52;color:#e1bd52}
+.hero-controls{display:flex;align-items:center;gap:10px;font:700 9px var(--sans);letter-spacing:.14em;color:#f0f0ed}.hero-controls button{width:30px;height:30px;display:grid;place-items:center;border:1px solid #ffffff70;border-radius:50%;background:#1b1b1b80;color:#fafafa;font:400 15px/1 var(--sans);cursor:pointer;transition:background .2s,border-color .2s,color .2s}.hero-controls button:hover,.hero-controls button:focus-visible{background:#e1bd52;border-color:#e1bd52;color:#1b1b1b;outline:none}.hero-bottom{align-items:center}
+@media(max-width:680px){.hero-controls button{width:28px;height:28px}}
+.hero-controls{background:#1b1b1bb8;padding:4px 6px;border-radius:999px;backdrop-filter:blur(4px)}.hero-art figcaption{padding:5px 9px;background:#1b1b1bb8;border-radius:2px;text-shadow:0 1px 2px #0008}
