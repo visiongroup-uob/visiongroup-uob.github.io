@@ -71,3 +71,133 @@
 .publication-year-group>.publication:first-of-type{border-top:1px solid #c59a00}
 .older-publications-toggle{margin-top:30px;justify-content:center;font-size:12px}
 .publication-year-cont{margin-top:0;border-top:0}.publication-year-cont>.publication:first-of-type{border-top:1px solid #e7e4df}
+
+/* Faculty contact form */
+.contact-trigger {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  justify-content: center;
+}
+
+.contact-dialog {
+  width: min(34rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--gold);
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 16px 60px #0003;
+  overflow: auto;
+  font-size: 1rem;
+}
+
+.contact-dialog::backdrop {
+  background: #111a;
+}
+
+.contact-heading,
+.contact-actions {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+.contact-heading {
+  justify-content: space-between;
+}
+
+.contact-heading h2 {
+  margin: 0;
+  font-size: clamp(1.65rem, 4vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.contact-close {
+  flex: 0 0 2.75rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: 1.5rem/1 var(--sans);
+  cursor: pointer;
+}
+
+.contact-dialog > p {
+  margin: .75rem 0 1.1rem;
+  color: var(--muted);
+}
+
+.contact-dialog form {
+  display: grid;
+  gap: .45rem;
+}
+
+.contact-dialog label {
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.contact-dialog form > :is(select, input, textarea) {
+  width: 100%;
+  min-width: 0;
+  margin: 0 0 .45rem;
+  padding: .6rem .75rem;
+  border: 1px solid #8a8882;
+  border-radius: 0;
+  background-color: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.contact-dialog select {
+  appearance: none;
+  padding-right: 2.2rem;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 1.05rem) 50%, calc(100% - .8rem) 50%;
+  background-size: .25rem .25rem;
+  background-repeat: no-repeat;
+}
+
+.contact-dialog textarea {
+  resize: vertical;
+}
+
+.contact-dialog :focus-visible,
+.contact-trigger:focus-visible {
+  outline: 2px solid #8b6900;
+  outline-offset: 3px;
+}
+
+.contact-recipient-email,
+.contact-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-status:empty {
+  display: none;
+}
+
+.contact-actions {
+  flex-wrap: wrap;
+}
+
+.contact-actions button {
+  min-height: 2.75rem;
+  padding: .6rem 1rem;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  font: 800 .9rem var(--sans);
+  cursor: pointer;
+}
+
+.contact-actions .contact-copy {
+  background: transparent;
+  color: var(--ink);
+}
