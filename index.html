@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,10 +29,34 @@
     <section class="intro section-wrap" id="research"><div class="section-kicker">01 <span>WHAT WE DO</span></div><div class="intro-content"><h2>From pixels to<br><em>perception and beyond.</em></h2><p>Our community spans foundational visual learning and real-world applications. We study how machines can interpret images, scenes, people and environments—and how people can engage with technology in more natural, meaningful ways.</p><div class="topic-grid"><article><span class="topic-no">01</span><h3>Computer Vision</h3><p>Visual understanding, recognition, tracking and learning.</p></article><article><span class="topic-no">02</span><h3>Imaging & Medical AI</h3><p>Computational imaging and machine learning for health.</p></article><article><span class="topic-no">03</span><h3>Graphics & 3D</h3><p>Generative models, reconstruction and digital worlds.</p></article><article><span class="topic-no">04</span><h3>VR · AR · XR</h3><p>Immersive interaction, perception and human-centred AI.</p><a class="topic-link" href="https://www.birmingham.ac.uk/research/centres-institutes/bhamxr" target="_blank" rel="noreferrer">BhamXR ↗</a></article></div></div></section>
     <section class="people-section" id="people"><div class="section-wrap"><div class="section-heading"><div><div class="section-kicker">02 <span>OUR COMMUNITY</span></div><h2>People behind<br><em>the pixels.</em></h2></div><p>Meet the researchers shaping visual learning at Birmingham. Browse by role and visit their personal pages for full biographies and current work.</p></div><div id="people-content"></div></div></section>
     <section class="pub-section section-wrap" id="publications"><div class="section-heading"><div><div class="section-kicker">03 <span>PUBLICATION ARCHIVE</span></div><h2>Ideas into<br><em>impact.</em></h2></div><p>Research outputs from faculty and honorary faculty, arranged by publication year. Use the linked profiles for each researcher’s full, current bibliography.</p></div><div class="pub-toolbar"><div class="year-filters" id="year-filters"></div><label class="search-box"><span>⌕</span><input id="pub-search" type="search" placeholder="Search papers or authors…" aria-label="Search publications"></label></div><div id="publication-list"></div><p class="data-note">The archive aggregates records from researcher pages, university research profiles and Google Scholar. Coverage varies by source; check the linked profiles for complete, current lists. Years are newest first, with works grouped by venue.</p></section>
-    <section class="news-section" id="news"><div class="section-wrap news-inner"><div><div class="section-kicker">04 <span>WHAT'S HAPPENING</span></div><h2>News, ideas<br><em>and activity.</em></h2><p>Research highlights, new papers, awards, seminars and community updates—all in one place.</p><a class="button button-dark" href="mailto:visuallearning@contacts.bham.ac.uk?subject=Visual%20Learning%20Group%20at%20UoB%20news">Share a group update <span>↗</span></a></div><div class="news-list" id="news-list"></div></div></section>
-    <section class="join-section section-wrap" id="join"><div class="join-copy"><div class="section-kicker">05 <span>WORK WITH US</span></div><h2>Build what's<br><em>next with us.</em></h2><p>We welcome enquiries from prospective PhD students, postdoctoral researchers, visiting scholars and collaborators. Explore the current opportunities listed on individual researcher pages.</p><a class="button button-light" href="mailto:visuallearning@contacts.bham.ac.uk?subject=Joining%20UoB%20Visual%20Learning%20Group">Get in touch <span>↗</span></a></div><div class="join-side"><div class="join-symbol">V<span>+</span></div><p>Curious minds.<br>Shared questions.<br>New perspectives.</p></div></section>
+    <section class="news-section" id="news"><div class="section-wrap news-inner"><div><div class="section-kicker">04 <span>WHAT'S HAPPENING</span></div><h2>News, ideas<br><em>and activity.</em></h2><p>Research highlights, new papers, awards, seminars and community updates—all in one place.</p><button class="button button-dark contact-trigger" type="button" data-contact-subject="Visual Learning Group news" aria-haspopup="dialog" aria-controls="faculty-contact">Share a group update</button></div><div class="news-list" id="news-list"></div></div></section>
+    <section class="join-section section-wrap" id="join"><div class="join-copy"><div class="section-kicker">05 <span>WORK WITH US</span></div><h2>Build what's<br><em>next with us.</em></h2><p>We welcome enquiries from prospective PhD students, postdoctoral researchers, visiting scholars and collaborators. Explore the current opportunities listed on individual researcher pages.</p><button class="button button-light contact-trigger" type="button" data-contact-subject="Enquiry about the Visual Learning Group" aria-haspopup="dialog" aria-controls="faculty-contact">Contact us</button></div><div class="join-side"><div class="join-symbol">V<span>+</span></div><p>Curious minds.<br>Shared questions.<br>New perspectives.</p></div></section>
   </main>
+  <dialog class="contact-dialog" id="faculty-contact" aria-labelledby="contact-title" aria-describedby="contact-intro">
+    <div class="contact-heading">
+      <h2 id="contact-title">Contact a faculty member</h2>
+      <button class="contact-close" type="button" aria-label="Close contact form">×</button>
+    </div>
+    <p id="contact-intro">Choose a faculty member and write a message. Open the draft in your email app to review and send it.</p>
+    <form id="faculty-contact-form" method="dialog">
+      <label for="contact-recipient">Faculty member</label>
+      <select id="contact-recipient" required autofocus>
+        <option value="">Choose a faculty member</option>
+      </select>
+      <p class="contact-recipient-email" id="contact-address" hidden></p>
+      <label for="contact-subject">Subject</label>
+      <input id="contact-subject" type="text" maxlength="150" required>
+      <label for="contact-message">Message</label>
+      <textarea id="contact-message" rows="5" maxlength="2500" required></textarea>
+      <div class="contact-actions">
+        <button type="submit">Open email draft</button>
+        <button class="contact-copy" type="button" hidden>Copy draft</button>
+      </div>
+      <p class="contact-status" id="contact-status" role="status"></p>
+    </form>
+  </dialog>
   <footer><div class="brand footer-brand"><a class="logo-link" href="https://www.birmingham.ac.uk/" aria-label="University of Birmingham homepage"><img class="uob-logo" src="https://brand.birmingham.ac.uk/wp-content/uploads/2024/01/2.-Positive-University-of-Birmingham-logo-on-white-background.jpg" alt="University of Birmingham"></a><a class="group-brand" href="#home">Visual Learning Group<b>@UoB</b></a></div><p>Computer vision · Imaging · Graphics · VR/AR</p><a href="https://www.birmingham.ac.uk/" target="_blank" rel="noreferrer">University of Birmingham ↗</a><small>© <span id="year"></span> Visual Learning Group@UoB</small></footer>
   <script src="data.js?v=35"></script><script src="app.js?v=19"></script>
+  <script src="contact.js?v=1"></script>
 </body>
 </html>
