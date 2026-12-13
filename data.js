@@ -43,6 +43,7 @@ const people = [
  {name:'Yuqi Hou',role:'PhD student',bio:'Eye gaze tracking and deep learning.',group:'PhD',photo:'assets/people/yuqi-hou.jpg',photoPosition:'natural',initials:'YH'},
  {name:'Zhuo Chen',role:'PhD student',bio:'Hand-object interaction and 3D contact modelling for grasp generation.',group:'PhD',url:'https://chzh9311.github.io/',photo:'assets/people/zhuo-chen.jpg',photoPosition:'natural',initials:'ZC'},
  {name:'Hyunjin Cho',role:'PhD student',bio:'Human and hand pose estimation; personalised hand modelling.',group:'PhD',url:'https://chojinie.github.io/',photo:'assets/people/hyunjin-cho.jpg',photoPosition:'natural',initials:'HC'},
+ {name:'Sieun Choi',role:'PhD student · Co-supervised with Dr. Amir Hajiyavand and Dr. Jiaqi Ye',bio:'Medical robotics.',group:'PhD',url:'https://sdiaeyu6n.github.io/',photo:'assets/people/sieun-choi.jpg',photoPosition:'natural',initials:'SC'},
  {name:'JunYeong Park',role:'Visiting PhD student · Dankook University, South Korea',group:'Visiting Students',photo:'assets/people/junyeong-park.png',photoPosition:'natural',initials:'JP'},
  {name:'Changhwan Choi',role:'Visiting PhD student · Dankook University, South Korea',group:'Visiting Students',photo:'assets/people/changhwan-choi.png',photoPosition:'natural',initials:'CC'},
  {name:'Jiahui Yin',role:'PhD student · 2024–',group:'PhD',photo:'assets/people/jiahui-yin.jpg',photoPosition:'natural',initials:'JY'},
