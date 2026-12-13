@@ -50,7 +50,7 @@ const heroSlides=[
 // Teaser/result figures from the group's latest published papers (extracted from their arXiv sources). Shown between the campus photos.
 const paperSlides=[
  {src:'assets/papers/tib-neurips2026.jpg',alt:'TIB attribution maps compared with prior methods on image–caption pairs',caption:'TIB · NEURIPS 2026',url:'https://arxiv.org/abs/2611.12997'},
- {src:'assets/papers/volco-neurips2026.jpg',alt:'VolCo hand grasps generated on a wine glass and a mug',caption:'VOLCO · NEURIPS 2026',url:'https://arxiv.org/abs/2610.10197'},
+ {src:'assets/papers/volco-neurips2026.jpg?v=2',alt:'VolCo hand grasps generated on a wine glass and a mug',caption:'VOLCO · NEURIPS 2026',url:'https://arxiv.org/abs/2610.10197'},
  {src:'assets/papers/brainbind-bmvc2026.jpg',alt:'Video frames generated from text retrieved from fMRI brain signals in BrainBind',caption:'BRAINBIND · BMVC 2026',url:'https://arxiv.org/abs/2611.05581'},
  {src:'assets/papers/multi-thumbs-eccv2026.jpg',alt:'Identity-consistent 3D human meshes tracked across a shot change in Multi-THuMBS',caption:'MULTI-THUMBS · ECCV 2026',url:'https://arxiv.org/abs/2607.01626'},
  {src:'assets/papers/peca-eccv2026.jpg',alt:'Line-art animation frame and its PeCA paint-bucket colourisation',caption:'PECA · ECCV 2026',url:'https://arxiv.org/abs/2608.00903'},
