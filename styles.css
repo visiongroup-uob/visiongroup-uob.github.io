@@ -70,3 +70,4 @@
 .publication-cont{font:500 12px var(--sans);color:#85817d;letter-spacing:0}
 .publication-year-group>.publication:first-of-type{border-top:1px solid #c59a00}
 .older-publications-toggle{margin-top:30px;justify-content:center;font-size:12px}
+.publication-year-cont{margin-top:0;border-top:0}.publication-year-cont>.publication:first-of-type{border-top:1px solid #e7e4df}
